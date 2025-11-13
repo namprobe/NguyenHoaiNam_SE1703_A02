@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "funewsmanagementsystem.client", "FUNewsManagementSystem.Client\funewsmanagementsystem.client.esproj", "{50229CE1-4A26-A1D0-ADB4-8EABDD706EB0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50229CE1-4A26-A1D0-ADB4-8EABDD706EB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50229CE1-4A26-A1D0-ADB4-8EABDD706EB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50229CE1-4A26-A1D0-ADB4-8EABDD706EB0}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{50229CE1-4A26-A1D0-ADB4-8EABDD706EB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50229CE1-4A26-A1D0-ADB4-8EABDD706EB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50229CE1-4A26-A1D0-ADB4-8EABDD706EB0}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1022258-4653-475B-8589-79B1E7A222C4}
+	EndGlobalSection
+EndGlobal
